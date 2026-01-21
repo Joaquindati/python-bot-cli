@@ -1,0 +1,6 @@
+streamlit
+googlemaps
+pandas
+requests
+beautifulsoup4
+lxml
